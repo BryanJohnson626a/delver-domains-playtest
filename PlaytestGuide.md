@@ -13,8 +13,8 @@ what to expect from an early build, and how to tell us what you think. **How to 
    **Run anyway**.
 4. Press **Play** when the title screen has connected.
 
-**On Linux** (new, and only tried on one laptop, with Kubuntu): download the file ending in `-linux.tar.gz` instead, unpack it and run
-`DelverDomain.x86_64`. It needs a 64-bit PC with Vulkan graphics. Please tell us which Linux you use and how it went.
+**On Linux:** download the file ending in `-linux.tar.gz` instead, unpack it and run
+`DelverDomain.x86_64`. It needs a 64-bit PC with Vulkan graphics.
 
 There's no login and no password. The game makes you an account the first time it connects.
 
