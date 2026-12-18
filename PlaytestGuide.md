@@ -6,11 +6,15 @@ what to expect from an early build, and how to tell us what you think. **How to 
 
 ## Set up
 
-1. **Download** the newest build: [the download page](https://github.com/BryanJohnson626a/delver-domains-playtest/releases/latest). It's for Windows only, and about 120 MB.
+1. **Download** the newest build: [the download page](https://github.com/BryanJohnson626a/delver-domains-playtest/releases/latest). It's about 120 MB. Take the file
+   ending in `-windows.zip`, or see *On Linux* below.
 2. **Unzip** it anywhere you like, and keep the files together.
 3. **Run** `DelverDomain.exe`. Windows may warn you about an unknown program, because the game isn't signed yet. Choose **More info**, then
    **Run anyway**.
 4. Press **Play** when the title screen has connected.
+
+**On Linux** (new, and only tried on one laptop, with Kubuntu): download the file ending in `-linux.tar.gz` instead, unpack it and run
+`DelverDomain.x86_64`. It needs a 64-bit PC with Vulkan graphics. Please tell us which Linux you use and how it went.
 
 There's no login and no password. The game makes you an account the first time it connects.
 
@@ -19,7 +23,8 @@ There's no login and no password. The game makes you an account the first time i
 **If the game runs slowly or looks plain,** change **Graphics quality** under **Options, Video**. It starts on Automatic: Medium with a separate
 graphics card, Low without. If the first minute is slow, it goes down one level and tells you. If you pick a level yourself, the game keeps it.
 
-**Please tell us your graphics card and how smoothly it ran,** even if it was fine. We haven't tried the game on a weaker PC yet.
+**Please tell us your graphics card and how smoothly it ran,** even if it was fine. The weakest PC we've tried is a 2016
+laptop, where it was playable on Low.
 
 **It has sound.** Music, effects, voices and the rest each have their own volume under **Options, Audio**.
 
@@ -74,6 +79,7 @@ On our Discord, post bugs in **#bug-reports** and thoughts or opinions in **#fee
 
 **If the game crashed or froze,** please also send the file `godot.log`. Paste `%APPDATA%\Godot\app_userdata\DelverDomain\logs` into the
 address bar of a File Explorer window to find it. Copy it before you start the game again, because each start begins a new one.
+On Linux it's in `~/.local/share/godot/app_userdata/DelverDomain/logs`.
 
 **If your party is stuck,** for example another party blocks a doorway, post in **#bug-reports** and we'll move it.
 

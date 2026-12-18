@@ -2,11 +2,13 @@
 
 Delver Domains is a multiplayer dungeon crawler where you run a guild of adventurers. It's a very early build, for playtesters.
 
-**[Download the newest build](https://github.com/BryanJohnson626a/delver-domains-playtest/releases/latest)** (Windows only)
+**[Download the newest build](https://github.com/BryanJohnson626a/delver-domains-playtest/releases/latest)** (Windows, or Linux to try out)
 
 1. Download the file ending in `-windows.zip`.
 2. Unzip it anywhere, and keep the files together.
 3. Run `DelverDomain.exe`. Windows may warn you, because the game isn't signed yet. Choose **More info**, then **Run anyway**.
+
+**On Linux** (new, and only tried on one laptop): download the file ending in `-linux.tar.gz` instead, unpack it and run `DelverDomain.x86_64`.
 
 There's no login. Progress is wiped between builds.
 
