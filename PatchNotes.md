@@ -3,6 +3,87 @@
 Only what changed since the build before. How to install and report is in the [playtest guide](PlaytestGuide.md); how to play is in
 the [new player guide](NewPlayerGuide.md).
 
+## 0.0.5 (Saturday 19 December 2026, during the first playtest)
+
+**Everyone starts over, with a new world,** and you need this build to connect. We're sorry about that. Gathering was levelling people far
+too fast, and a lot has changed because of your reports. Thank you for them.
+
+**Levels and money**
+- **Fights give twice the experience.** Gathering and crafting give your character very little: a few minutes used to be worth several
+  levels. They still train the trade itself as fast as before.
+- **You start with 300 gold instead of 1,300.** That's enough to hire a couple more people, or to gear up the ones you have.
+- **Starting gear is fuller:** Warriors have a shield, and everyone brings a potion.
+- **The General Store sells simple healing and mana potions** in place of Blood Tonics, Mana Shards and antidotes. They restore less, and the better ones are yours to craft or find.
+- **Every facility costs materials now,** mostly stone, with some wood and a little metal, besides gold.
+- **Choosing a facility to build shows what it does,** what it can make, what it costs and how long it takes. While it's being built, you see the time left.
+
+**Gathering**
+- **Every character has a slot for a gathering tool,** so a pick no longer takes the place of a weapon.
+- **Monsters can find you while you gather,** about once every two minutes.
+- **There are four small things to gather close to the dungeon's entrance:** Loose Ore, Undergrowth, an Old Burrow and a Faint Leyline. They give less than the full-sized ones further in.
+- **You come into the dungeon on the island in the middle of the first room,** not in its corner.
+- **Copper and tin veins give much less stone,** so your pack no longer fills up with it.
+- An empty resource goes dark, and its tooltip counts down while you gather. The leyline's sound is lower and softer.
+
+**Crafting and storage**
+- **Crafting also uses what's in your party's pack** while the party is in town.
+- **Sort puts things where they belong:** equipment in the Armory, light materials in the Storage Room and heavy ones in the Resource Depot, if you have them.
+- Searching for a recipe also finds it by its materials.
+- **The Workbench has a Storage button.** Anything that seemed to have gone missing is in there. Benches no longer appear in the General Store's sell list.
+- The crafting window shows how many of each material you have, marks what you can make now in green, and stops at the number you can afford.
+- You can assign and unassign a crafter in the crafting window. Recipes are in a sensible order, and pointing at what a recipe makes shows its details.
+- Charcoal takes 1 Branch, or 1 Log makes 4. One Bark makes 2 Tannin. Charcoal and Tannin sell for less, and Bark for a little more.
+
+**Walking, the camera and the map**
+- **Up is always up the screen,** however you've turned the camera.
+- **The camera can't leave the room any more,** and `C` brings it back to your party.
+- **You don't walk straight back out of the dungeon any more.** After you go in or out or take stairs, let go of the key once before you walk on.
+- Parties arriving in the dungeon keep a little distance from each other.
+- **Walk Here** on the map takes your party to any room you've explored on this floor. **Return to town** takes you to the way out, from the first floor.
+- The party stands still for a moment after a fight. Walking to a spot takes fewer turns.
+- The **Enter Dungeon** button is gone. Walk into the great gate instead.
+- Fixed: thin lines across the map.
+
+**Fights**
+- **There's a new kind of goblin.** Goblins in small groups no longer lose their nerve and run, and they come in larger groups further in.
+- **Damage and healing show as numbers** over whoever they land on.
+- An arrow marks whose turn it is, and the target list shows full health beside current health.
+- One character speaks at a time.
+- **Fixed: conditions you set in Tactics weren't saved.** They also read more plainly now.
+
+**Chat**
+- **`Enter` starts a chat line and sends it,** and then the keys walk your party again. `Escape` leaves the chat.
+- **The chat stays where you put it.** A fight no longer moves it, shrinks it or switches it to the combat log. It starts at the bottom right.
+- **Chat shows your Guild Master's first name.** Point at it for the full name and the guild. No two Guild Masters can have the same full name.
+- **Fixed: a chat channel went silent after its 200th message.** New messages were dropped instead of the oldest ones.
+
+**Town**
+- Pointing at a party shows its Guild Master's name and its guild. If you'd rather see the guild first, there's a switch under **Options, Look**. We'd like to know which you prefer.
+- **Choose a colour for your Guild Master's clothes** when you make them. Everyone sees it in town.
+- A few of the townspeople have names and something to say. Click one to talk.
+- You can pet the animals. Click one when your party is near.
+
+**Items and windows**
+- **Brass and stone is the interface's new starting look.** The other two are still under **Options, Look**.
+- **Shift-click** moves an item between the pack and the Vault. **Move all to vault** empties the pack.
+- **You can destroy an item:** right-click it. It asks first, and the item is gone for good.
+- **Characters can carry much less:** 1 weight for each point of STR instead of 5. Over that, the number turns amber, and above twice as
+  much they can't take anything more. Heavy armor and weapons are for the strong now.
+- Weapons say what damage they do, and every item says what it sells for.
+- Clicking anywhere in a window brings it to the front, and scrolling over a window no longer zooms the camera.
+- If you give an action a key that's already in use, the two swap.
+- Clicking the ground while a shop or a hall window is open doesn't walk your party away.
+- Fixed: an item you moved to a place it can't go stayed grey for a second.
+
+**Guild and shops**
+- **You can rename and dismiss your adventurers** in the Guild window while the party is in town. Their gear goes to your storage.
+- The Party window shows how far each character is from the next level.
+- If you can't hire someone, the Tavern says why under the button.
+- The stores no longer sell crafted accessories, so there's a reason to make them.
+- When you make a character, the personality's best effects come first.
+- The icons of the Acolyte Robe and the Neophyte Vestments were swapped. They're right now.
+- The game has its own icon.
+
 ## 0.0.4 (Friday 18 December 2026)
 
 **Your progress from 0.0.3 is gone,** and you need this build to connect.

@@ -18,27 +18,27 @@ Your Guild Master is your own character. Pick a job, a background and a personal
 
 | Job | What it does | Starts with |
 |---|---|---|
-| **Warrior** | Stands in front, takes hits and draws enemies' attacks | Sword, heavy coat |
-| **Rogue** | Precise strikes and critical hits; light on its feet | Spear, light tunic |
-| **Mage** | Fire, ice and lightning, often on several enemies at once; fragile | Staff with ice, fire and lightning; robes |
-| **Priest** | Heals and shields the party | Scepter, vestments |
+| **Warrior** | Stands in front, takes hits and draws enemies' attacks | Sword, shield, heavy coat, Healing Potion |
+| **Rogue** | Precise strikes and critical hits; light on its feet | Spear, light tunic, Healing Potion |
+| **Mage** | Fire, ice and lightning, often on several enemies at once; fragile | Staff with ice, fire and lightning; robes, Mana Potion |
+| **Priest** | Heals and shields the party | Scepter, vestments, Mana Potion |
 
 Any job works, because you get **two free companions** in two of the other jobs. Your personality and most of your background only nudge your
 stats, so pick what you like. Some backgrounds also have a perk for your whole guild; lines marked **(WIP)** don't work yet. Then name your guild, design its crest and start.
 
 **If you don't end up with a Priest, hire one early.** Health doesn't come back on its own after a fight, and a Priest's healing spell
-is the main way to restore it. Blood Tonics from the General Store help too.
+is the main way to restore it. Healing Potions from the General Store help too.
 
 ### 2. Look around town
 
-You start in your **Guild Hall** with 1,300 gold. The panel on the left takes you to the five places in town:
+You start in your **Guild Hall** with 300 gold. The panel on the left takes you to the five places in town:
 
 | Place | What it's for |
 |---|---|
 | **Guild Hall** | Storage, crafting and your guild's rooms |
 | **Town Square** | The middle of town, with the dungeon entrance |
 | **Tavern** | Hiring adventurers |
-| **General Store** | Basic gear, Blood Tonics (restore health), Mana Shards (restore mana) and antidotes |
+| **General Store** | Basic gear, Healing Potions and Mana Potions |
 | **Trading Post** | Crafting materials |
 
 You can press a place's button, or walk there with the **arrow keys**. `E` talks to people and opens things. The great stone gate in the
@@ -67,9 +67,9 @@ You can't change the formation during a fight.
 
 ### 5. Enter the dungeon
 
-Press **Enter Dungeon**, or walk through the gate in the Town Square. You arrive in the **Sunken Hold**. Walk with the arrow keys; open the map with `M`.
+Walk through the gate in the Town Square. You arrive in the **Sunken Hold**. Walk with the arrow keys; open the map with `M`.
 
-Monsters can find you while you walk **and while you stand still**. You're safe from new attacks within two steps of a door, though
+Monsters can find you while you walk, **and while you gather**. You're safe from new attacks within two steps of a door, though
 you can still be joined by more enemies in a fight that has already started.
 
 ### 6. Win a fight
@@ -95,21 +95,21 @@ Between fights, open **Party** (`P`), choose your Priest and use **Cast / Use** 
 - **Health doesn't refill by itself** outside a fight. **Mana does:** slowly in the dungeon (about 17 minutes from empty to full), and
   quickly in town (under 2 minutes).
 - **Going back to town doesn't heal someone who is only hurt.** It does bring back anyone who was knocked out, at full health.
-- In a fight, everyone regains 1 mana at the start of each of their turns. A Mana Shard gives back more.
-- **Blood Tonics and Mana Shards work in and out of fights.** Put them in a character's consumable slots before you leave town.
+- In a fight, everyone regains 1 mana at the start of each of their turns. A Mana Potion or Mana Shard gives back more.
+- **Potions, Blood Tonics and Mana Shards work in and out of fights.** Put them in a character's consumable slots before you leave town.
   Between fights, use one from the same **Cast / Use** button. Using one in a fight takes that character's turn.
 
 ### 8. Gather on the way
 
 When you find an ore vein, a tree or another resource, stand next to it and press `G`. You collect until you move, until it runs out, or until
-your pack can't hold any more ("Pack full" appears over your party). It grows back after a few minutes. You don't need any tools, but a tool makes it faster.
+your pack can't hold any more ("Pack full" appears over your party). Monsters may interrupt you. You keep what you've gathered, and can go on after the fight. An empty one goes dark, and grows back after a few minutes. You don't need any tools, but a tool makes it faster. Each character has a slot for one, beside their gear.
 
 Looking for something in particular? [Where to find resources](#where-to-find-resources) has a map.
 
 ### 9. Go home and craft
 
-Walk back to the entrance and leave. Move your materials from the pack into the hall's storage, then open
-**Facilities** and choose the **Workbench**. Assign a crafter, pick a recipe and start.
+Walk back to the entrance and leave, or press **Return to town** on the map. Open the **Vault** and the **Pack**, and press
+**Move all to vault**. Then open **Facilities** and choose the **Workbench**. Assign a crafter, pick a recipe and start.
 
 A **Copper Sword** for your Warrior is a good first goal. It takes 3 copper ingots, and each ingot takes 2 copper ore and 1 coal. So bring
 home 6 copper ore and 3 coal, smelt the ingots, then make the sword.
@@ -120,8 +120,7 @@ Your guild has one quest: **Slay the Hold's Guardian**, the boss at the bottom o
 crafted gear before you try. Until then: fight, gather, craft, go a floor deeper, repeat.
 
 **Stay on the first floor until your party is about level 3,** and heal up between fights. Auto Battle is fine for easy fights, but give the orders
-yourself in the hard ones. Gathering gives experience too, so stop for what you
-find on the way.
+yourself in the hard ones. Stop for the resources you find on the way: they become your next gear.
 
 ---
 
@@ -132,12 +131,15 @@ The game's own map (`M`) marks every resource with the same green diamond and do
 
 ![Map of the Sunken Hold's first floor, with every resource marked](floor1-map.png)
 
-You start in the **Flooded Gatehall**, in the middle. The room you're in is named at the top left of the screen. Everything grows back 4 to 10
+You start in the **Flooded Gatehall**, in the middle, and the way out is at the foot of its big pillar. The room you're in is named at the top left of the screen. Everything grows back 4 to 10
 minutes after it runs out. Other guilds use the same resources, so you may find one empty.
+
+The four small ones in the first rooms hold little and give it slowly. They're for getting started: move on to the full-sized ones soon.
 
 | For | Nearest | The most |
 |---|---|---|
-| A little of most things | Flooded Gatehall, where you start | Rubble Garden or Overgrown Crypt, one room away |
+| **Your very first materials** | Flooded Gatehall, where you start: **Loose Ore, Undergrowth, an Old Burrow and a Faint Leyline** | One more of each in the halls out of it |
+| A little of most things | Flooded Gatehall | Rubble Garden or Overgrown Crypt, one room away |
 | **Copper, coal** | Copper Diggings: north door, then east | Quartz Cutting |
 | **Wood, flax, herbs** | Rooted Tombs: south door, then west | Orc Woodyard, from Copper Diggings by Leywell Road |
 | **Animals:** pelts, bone, feathers, blood | Python Den: south door, then keep south | Python Den |
@@ -251,7 +253,7 @@ casts. What's left over stays on the bar.
 Each job leans on one: Warrior STR, Rogue AGI, Mage INT, Priest WIL. When you hire, look for a high number in that stat.
 
 **Levels.** Winning a fight gives experience to everyone still standing. It raises the character's level and their job's level separately.
-Both stop at 10 in this playtest. Gathering and crafting also teach the character and their trade.
+Both stop at 10 in this playtest. Gathering and crafting teach the trade, and the character only a little.
 
 **Skills** are lasting bonuses you choose. Open **Skills** (`K`).
 - A character gets a slot at level 2 and another at level 6, and a **major slot** at level 10.
@@ -265,20 +267,24 @@ half health, heal them" above "attack the weakest enemy". With no rules, charact
 
 ## Reference: gear
 
-- Each character has a main hand, an off hand, armor, three accessories and three consumable slots. Two-handed weapons need both hands.
+- Each character has a main hand, an off hand, armor, two accessories, three consumable slots and a slot for a gathering tool. Two-handed weapons need both hands.
 - **Monsters don't drop gear.** You make it, or buy the simple novice gear at the General Store.
 - **Gear wears out with use. At zero it's gone for good**, so watch its durability and repair it at a crafting room with materials.
 - **Novice gear can't be repaired.** Buy another or craft something better.
 - **Arrows and bolts** go in the off hand and don't run out. Bows use arrows, crossbows use bolts. You can't use a shield with either.
-- Every item has a weight. A character with high STR can wear and carry heavier gear.
-- Your party's pack holds 10 kinds of item and 200 weight.
+- **Every item has a weight.** A character is meant to wear and carry 1 for each point of STR. Over that, the number turns amber. At twice
+  as much, they can't take anything more. Heavy armor and weapons are for strong characters.
+- Your party's pack holds 10 kinds of item and 200 weight. **Shift-click** an item to move it between the pack and the Vault, or right-click it to destroy it.
+- The Vault's **Sort** button also puts things away: equipment in an Armory, light materials in a Storage Room and heavy ones in a Resource
+  Depot, if you've built them.
 
 ## Reference: crafting and building
 
 Anyone can do any trade. Some are simply better at it, depending on their stats and practice.
 
 **The Workbench** does every trade, one crafter at a time, but can't make or repair rare gear. For that, build a bigger room in one of your
-hall's **five empty slots**. Each costs 400 gold and some materials:
+hall's **five empty slots**. Each costs 400 gold and materials: mostly stone, with some planks or logs, nails and a few other parts. The
+Workbench can make all of them.
 
 | Room | Trades |
 |---|---|
@@ -287,11 +293,11 @@ hall's **five empty slots**. Each costs 400 gold and some materials:
 | **Studio** | Runemaster, Artificer, Scholar |
 | **Workshop** | Carpenter, Tailor, Alchemist |
 
-You can cancel a room while it's being built and get everything back. Other rooms add storage or beds.
+You can cancel a room while it's being built and get everything back. Other rooms add storage or beds, and cost less.
 
 **Most things take more than one step.** Ore becomes an ingot before it becomes a sword. Pick the finished item you want, see what it
 needs, and work backwards. Two filters help: **Craftable** shows what this bench and its crafters can make, and **Have materials** shows
-what you have the materials and gold for. Turn on both to see what you could start right now.
+what you have the materials and gold for, counting your party's pack while the party is in the city. Turn on both to see what you could start right now.
 
 [Where to find resources](#where-to-find-resources) says what to bring home for each kind of gear.
 
@@ -321,8 +327,9 @@ the same time, one on each side, and every guild that helps win completes the qu
 
 | Do this | Press |
 |---|---|
-| Walk your party | Arrow keys |
+| Walk your party | Arrow keys, or click the ground. On the map, right-click a room for **Walk Here** |
 | Move the camera | `W` `A` `S` `D` |
+| Bring the camera back to your party | `C` |
 | Turn the camera | Hold the right mouse button and drag |
 | Zoom | Mouse wheel |
 | Talk, open, use stairs | `E` |
@@ -332,6 +339,7 @@ the same time, one on each side, and every guild that helps win completes the qu
 | Formation, Map | `F`, `M` |
 | Guild, Bestiary, Planner | `L`, `B`, `N` |
 | Adjust the look | `F4` |
+| Chat: start a line, and send it | `Enter` (`Escape` to stop typing) |
 | Close a window, or open the menu | `Esc` |
 
 You can change any of these under **Options, Controls**.

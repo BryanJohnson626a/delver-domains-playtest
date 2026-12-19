@@ -36,7 +36,7 @@ server, so check **#start-here**.
 
 ## Before you start
 
-- **Progress is wiped between builds.** Everyone starts again from nothing, so don't get too attached to a guild.
+- **Some new builds start everyone over.** The [patch notes](PatchNotes.md) say which, so don't get too attached to a guild. 0.0.5 is one of them.
 - **Your account is a file on your PC.** To move to another PC, use **Options, Account, Export** there first, then **Import** on the
   title screen of the new one. Keep that file private: anyone who has it can play as you.
 - **Everyone shares one world.** You may meet other testers' parties in the dungeon.
@@ -61,10 +61,11 @@ Anything helps. These questions matter most:
 
 1. **Where did you get stuck or confused?** What did you think would happen?
 2. **Did the fights feel fair?** Which were too easy, too hard or dull?
-3. **How long did your party take to reach level 3?** Did that feel too slow, about right or too fast?
+3. **How long did your party take to reach level 3?** Did that feel too slow, about right or too fast? 0.0.5 changes this a lot.
 4. **Did you want to keep going?** If you stopped, what made you stop?
 5. **Did crafting and gathering feel worth doing?**
-6. **How did it look, sound and run?** Was anything hard to see or read, or too loud? What graphics card do you have, and was it smooth?
+6. **Guild Master names or guild names?** The switch is under **Options, Look**. Which one helps you more to tell people apart?
+7. **How did it look, sound and run?** Was anything hard to see or read, or too loud? What graphics card do you have, and was it smooth?
 
 Being confused is useful feedback. Please say so instead of working it out quietly.
 
@@ -95,30 +96,19 @@ On Linux it's in `~/.local/share/godot/app_userdata/DelverDomain/logs`.
 - The log can show a fight from another guild in the same area. After reconnecting, it also repeats the end of your last fight.
 
 **Gathering and crafting**
-- **Gathering gives far too much experience** compared with fighting. A few minutes can take a character to level 3.
-- **Something you made may stay in the Workbench without showing there.** If it seems to be missing, open the General Store's sell list and look
-  under the Workbench. Please tell us which recipe it was.
+- **If your Vault is full, what you make stays in the Workbench.** Press **Storage** on the bench to take it out.
 - The map shows every resource with the same green diamond. The [how to play guide](NewPlayerGuide.md#where-to-find-resources) has a map that tells them apart.
-- An empty resource looks the same as a full one, and the amount in its tooltip doesn't count down while you gather.
-- You can't throw items away in the dungeon.
-- The number to craft goes up to 99 even when you don't have the materials.
-- Crafting only uses what's in your hall, not what's in your party's pack.
 
 **Windows and controls**
 - **If clicking to walk stops working in town,** go into the dungeon and back. Please tell us what you had open.
-- An item you move to a place it can't go turns grey for about a second, then comes back.
-- Scrolling over a window can zoom the camera.
-- Clicking inside a window doesn't bring it to the front. Click its title instead.
-- The movement keys don't turn with the camera.
-- Don't hold the movement key while you enter the dungeon: you can walk straight back out.
+- After you enter or leave the dungeon or take stairs, let go of the movement key once before you walk on.
+- The crafting window changes width when you pick a recipe.
 
 **Elsewhere**
 - On an older or built-in graphics card the game may run slowly. Set **Graphics quality** to **Low** under **Options, Video**.
 - Guild Master backgrounds list some perks marked **(WIP)**. Those don't do anything yet.
 - Two call-outs in a fight can overlap for a moment.
 - When you come home from the dungeon, the fountain's statue hides part of your party until you move.
-- When a party gathers, everyone may speak at once and the bubbles overlap.
-- The party of a player who is offline shows as "Monster" instead of its jobs.
 - With the `Esc` menu open, the arrow keys also walk your party.
 - Some rooms in the dungeon have shortcuts that will be removed.
 - Every portrait is human, whatever you pick.

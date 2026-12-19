@@ -72,8 +72,9 @@ which ignore some armor; Fire Arrows (rare, Runemaster).
 **Poisons and oils** (Alchemist) are used in a fight, from a consumable slot. They take a turn to put on, then give every weapon hit a
 chance to do more, until the fight ends: Viper Venom (poison), Fire Oil (burn), and the rare Nightshade Poison (strong poison) and Frost Oil (chill).
 
-**Tonics and mana** go in a consumable slot too, and work in and out of fights. Blood Tonic: 12 health. Mana Shard: 20 mana. The General
-Store sells both, and the Occultist and Runemaster make them, along with the stronger Greater Blood Tonic (20 health) and Mana Crystal
+**Tonics and mana** go in a consumable slot too, and work in and out of fights. The General Store sells the
+Healing Potion (8 health) and Mana Potion (12 mana). The Occultist and Runemaster make the better Blood Tonic (12 health) and Mana Shard
+(20 mana), along with the stronger Greater Blood Tonic (20 health) and Mana Crystal
 (35 mana).
 
 ## Mage

@@ -10,7 +10,7 @@ Delver Domains is a multiplayer dungeon crawler where you run a guild of adventu
 
 **On Linux:** download the file ending in `-linux.tar.gz` instead, unpack it and run `DelverDomain.x86_64`.
 
-There's no login. Progress is wiped between builds.
+There's no login. Some builds start everyone over; [What's new](PatchNotes.md) says when. 0.0.5 is one of them.
 
 **New here?** Read [how to play](NewPlayerGuide.md): a tutorial, and a map of the first floor with every resource. The [playtest guide](PlaytestGuide.md) covers updating, known issues and how to give
 feedback, and the [gear list](GearList.md) has every weapon and what it does. [What's new](PatchNotes.md) lists the changes in each build.
