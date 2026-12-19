@@ -1,9 +1,13 @@
-# Delver Domains: new player guide
+# Delver Domains: how to play
 
 You run a guild. You hire adventurers, send a party of up to five into a dungeon, gather materials there, and turn them into
 better gear at home. Fights are turn-based. You can give every order yourself or let the party fight on its own.
 
-The first half of this guide walks you through your first hour. The second half is a reference to come back to.
+This guide has three parts:
+
+1. **[Your first hour](#your-first-hour):** a walkthrough from making a character to your first crafted sword.
+2. **[Where to find resources](#where-to-find-resources):** a map of the first floor, and what to make from what you find.
+3. **Reference:** fighting, your adventurers, gear, crafting and the keys, to look up when you need them.
 
 ## Your first hour
 
@@ -100,6 +104,8 @@ Between fights, open **Party** (`P`), choose your Priest and use **Cast / Use** 
 When you find an ore vein, a tree or another resource, stand next to it and press `G`. You collect until you move, until it runs out, or until
 your pack can't hold any more ("Pack full" appears over your party). It grows back after a few minutes. You don't need any tools, but a tool makes it faster.
 
+Looking for something in particular? [Where to find resources](#where-to-find-resources) has a map.
+
 ### 9. Go home and craft
 
 Walk back to the entrance and leave. Move your materials from the pack into the hall's storage, then open
@@ -116,6 +122,75 @@ crafted gear before you try. Until then: fight, gather, craft, go a floor deeper
 **Stay on the first floor until your party is about level 3,** and heal up between fights. Auto Battle is fine for easy fights, but give the orders
 yourself in the hard ones. Gathering gives experience too, so stop for what you
 find on the way.
+
+---
+
+## Where to find resources
+
+The game's own map (`M`) marks every resource with the same green diamond and doesn't say which is which yet. Until it does, use this one.
+**It gives away the whole first floor,** so skip it if you'd rather explore.
+
+![Map of the Sunken Hold's first floor, with every resource marked](floor1-map.png)
+
+You start in the **Flooded Gatehall**, in the middle. The room you're in is named at the top left of the screen. Everything grows back 4 to 10
+minutes after it runs out. Other guilds use the same resources, so you may find one empty.
+
+| For | Nearest | The most |
+|---|---|---|
+| A little of most things | Flooded Gatehall, where you start | Rubble Garden or Overgrown Crypt, one room away |
+| **Copper, coal** | Copper Diggings: north door, then east | Quartz Cutting |
+| **Wood, flax, herbs** | Rooted Tombs: south door, then west | Orc Woodyard, from Copper Diggings by Leywell Road |
+| **Animals:** pelts, bone, feathers, blood | Python Den: south door, then keep south | Python Den |
+| **Gems, quartz** | One seam in Copper Diggings | Quartz Cutting: south door, then Grave Turn east |
+| **Scrap, artifacts, mana** | Rune Cellar: east door, then past Rubble Garden | Ruined Leywell, north of Copper Diggings |
+
+**Stay out of the Acid Sump and the Spitting Mire** until you're ready for big packs of slimes. Both have stairs down and nothing to gather.
+
+### What to make from it
+
+You can make all of these at the plain Workbench. They're good first upgrades over the gear you start with.
+
+| Job | Item | Made from | Gather |
+|---|---|---|---|
+| Warrior | Copper Sword, or a Round Shield | 3 Copper Ingots each | Copper and coal |
+| Warrior | Bone Axe | 1 Bone Plate, 1 Wooden Rod | Boars and wood |
+| Rogue | Shortbow | 2 Wooden Rods, 1 Linen Thread | Wood and flax |
+| Rogue | Javelin | 3 Wooden Rods | Wood |
+| Mage | Ice Mage Staff | 2 Wooden Rods, 2 Stable Mana | Wood and any leyline |
+| Priest | Feather Fan | 3 Brown Feathers, 1 Linen Cloth | Cave owls and flax |
+| Warrior | Copper Lamellar (armor) | 5 Copper Ingots | Copper and coal |
+| Rogue | Leather Vest (armor) | 3 Tanned Leather, 1 Leather Strip | Boars, and bark from willows |
+| Mage, Priest | Acolyte Robe, or Vestments of the Eye | 3 Linen Cloth, 1 Linen Thread | Flax |
+| Anyone | Rings | 1 Copper Ingot, 1 gem | Copper, coal and a Quartz Geode |
+
+### Materials that take an extra step
+
+| You need | How to get it |
+|---|---|
+| **Ingots** | 2 Copper Ore and 1 Coal each |
+| **Wooden Rods** | 1 from a Branch, or 10 from a Log. Timber makes Logs |
+| **Pelts, bone, feathers, blood** | **Butcher** the animals you bring home |
+| **Leather** | Scrape pelts into hides, then tan them with Tannin, which is made from Bark |
+| **Linen** | Spin flax into thread, then weave it into cloth |
+| **Gems** | **Crack** a Quartz Geode for one gem at random: Amethyst, Citrine, Agate or Onyx. A seam holds only about two geodes |
+| **Stable Mana** | One Unstable Mana with one Air, Earth, Fire or Water Mana. Any leyline gives both |
+| **Orichalcum, Parts** | **Sort** Scrap. Orichalcum turns up about one time in five |
+| **Condensers and other mechanisms** | **Disassemble** an Artifact for a chance at one of the six |
+| **Vital Essence** | 2 of any animal's blood |
+| **Paper, Ink** | Timber for paper; small bones, burned to ash, for ink |
+
+Stone blocks are very heavy, so you can only carry a few at a time. The **Trading Post** sells many raw materials, at a high price.
+
+### What isn't on the first floor
+
+| Resource | First found | For |
+|---|---|---|
+| Lotus | Floor 2, Mire Pools | Silk |
+| Quartz Clusters | Floor 2, Glitter Crack | Many geodes at once |
+| Crocodiles | Floor 2, Ossuary | Scales, claws and pelts |
+| Oak, limestone, falcons, barracudas, Ancient Tomes | Floor 3 | Rare gear and stone |
+| Broken machines | Floor 4 | Artifacts |
+| Tin | Floor 5 | Bronze |
 
 ---
 
@@ -218,17 +293,7 @@ You can cancel a room while it's being built and get everything back. Other room
 needs, and work backwards. Two filters help: **Craftable** shows what this bench and its crafters can make, and **Have materials** shows
 what you have the materials and gold for. Turn on both to see what you could start right now.
 
-**What you need to bring home**
-
-| To make | Gather |
-|---|---|
-| Metal weapons, shields | Copper, tin and coal, from veins and seams |
-| Bows, spears, arrows | Wood, from trees |
-| Robes and other cloth | Flax and silk |
-| Leather and bone gear | Animals, from hunting grounds |
-| Staves, wands, books | Mana and old relics, found by dowsing |
-
-Stone blocks are very heavy, so you can only carry a few at a time.
+[Where to find resources](#where-to-find-resources) says what to bring home for each kind of gear.
 
 ## Reference: gold
 

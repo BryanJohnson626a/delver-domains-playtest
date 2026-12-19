@@ -12,7 +12,7 @@ Delver Domains is a multiplayer dungeon crawler where you run a guild of adventu
 
 There's no login. Progress is wiped between builds.
 
-**New here?** Read the [new player guide](NewPlayerGuide.md). The [playtest guide](PlaytestGuide.md) covers updating, known issues and how to give
+**New here?** Read [how to play](NewPlayerGuide.md): a tutorial, and a map of the first floor with every resource. The [playtest guide](PlaytestGuide.md) covers updating, known issues and how to give
 feedback, and the [gear list](GearList.md) has every weapon and what it does. [What's new](PatchNotes.md) lists the changes in each build.
 
 This page holds downloads and guides only. To report a bug or give feedback, use the playtest's Discord.

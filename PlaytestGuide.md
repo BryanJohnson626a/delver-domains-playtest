@@ -1,8 +1,8 @@
 # Delver Domains: playtest guide
 
 Thank you for testing Delver Domains, a multiplayer dungeon crawler where you run a guild of adventurers. This page covers setting up,
-what to expect from an early build, and how to tell us what you think. **How to play is in the
-[new player guide](NewPlayerGuide.md).**
+what to expect from an early build, and how to tell us what you think. **New to the game? The
+[how to play guide](NewPlayerGuide.md) is a tutorial,** with a map of the first floor.
 
 ## Set up
 
@@ -94,11 +94,31 @@ On Linux it's in `~/.local/share/godot/app_userdata/DelverDomain/logs`.
 - Punishing Stance doesn't answer glancing blows. With the Parry skill too, a parried glance uses up the round's reaction, so it won't strike back that round.
 - The log can show a fight from another guild in the same area. After reconnecting, it also repeats the end of your last fight.
 
+**Gathering and crafting**
+- **Gathering gives far too much experience** compared with fighting. A few minutes can take a character to level 3.
+- **Something you made may stay in the Workbench without showing there.** If it seems to be missing, open the General Store's sell list and look
+  under the Workbench. Please tell us which recipe it was.
+- The map shows every resource with the same green diamond. The [how to play guide](NewPlayerGuide.md#where-to-find-resources) has a map that tells them apart.
+- An empty resource looks the same as a full one, and the amount in its tooltip doesn't count down while you gather.
+- You can't throw items away in the dungeon.
+- The number to craft goes up to 99 even when you don't have the materials.
+- Crafting only uses what's in your hall, not what's in your party's pack.
+
+**Windows and controls**
+- **If clicking to walk stops working in town,** go into the dungeon and back. Please tell us what you had open.
+- An item you move to a place it can't go turns grey for about a second, then comes back.
+- Scrolling over a window can zoom the camera.
+- Clicking inside a window doesn't bring it to the front. Click its title instead.
+- The movement keys don't turn with the camera.
+- Don't hold the movement key while you enter the dungeon: you can walk straight back out.
+
 **Elsewhere**
 - On an older or built-in graphics card the game may run slowly. Set **Graphics quality** to **Low** under **Options, Video**.
 - Guild Master backgrounds list some perks marked **(WIP)**. Those don't do anything yet.
 - Two call-outs in a fight can overlap for a moment.
 - When you come home from the dungeon, the fountain's statue hides part of your party until you move.
+- When a party gathers, everyone may speak at once and the bubbles overlap.
+- The party of a player who is offline shows as "Monster" instead of its jobs.
 - With the `Esc` menu open, the arrow keys also walk your party.
 - Some rooms in the dungeon have shortcuts that will be removed.
 - Every portrait is human, whatever you pick.
